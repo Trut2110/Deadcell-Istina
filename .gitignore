@@ -1,0 +1,9 @@
+*.zip
+out/
+__pycache__/
+*.log
+*.wav
+*.mp4
+*.blend
+*.jpg
+*.npy
