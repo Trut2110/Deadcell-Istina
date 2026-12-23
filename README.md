@@ -47,4 +47,6 @@
 
 在 PowerShell 中校验：`Get-FileHash .\Istina-V13-Steam-Test.zip -Algorithm SHA256`，确认输出与上面的值一致。
 
+声明：本项目大部分工作由GPT完成，辅以Minimax M4
+
 本 Mod 为非官方同人作品，与 Motion Twin / Evil Empire 无关。请使用正版《死亡细胞》。
