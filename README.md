@@ -1,5 +1,7 @@
 # 真理 · Istina ｜ Dead Cells V13 动作测试版
 
+![真理 Istina 在《死亡细胞》中的游戏内实机预览](docs/preview.jpg)
+
 > **下载：** [Istina-V13-Steam-Test.zip](https://github.com/Trut2110/Deadcell-Istina/releases/tag/v13-steam-test)（GitHub Releases 附件）  
 > **SHA-256：** `FC04F2C23CFF1A6EC746218F0630483B93767B0267E423E199348A2E25DE627D`
 
