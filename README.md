@@ -1,9 +1,9 @@
-# 真理 Istina · 死亡细胞 V16
+# 真理 Istina · 死亡细胞 V16.1
 
 ![真理 Istina 在《死亡细胞》中的游戏内实机预览](docs/preview.jpg)
 
-> **下载：** [Istina-V16-Steam.zip](https://github.com/Trut2110/Deadcell-Istina/releases/tag/v16-steam-test)（GitHub Releases 附件）  
-> **ZIP SHA-256：** `57554A849ED2170A14A341735D5F7C99D7C29766E37E4923B80D958778162A3B`
+> **下载：** [Istina-V16.1-Steam.zip](https://github.com/Trut2110/Deadcell-Istina/releases/tag/v16.1-steam-test)（GitHub Releases 附件）  
+> **ZIP SHA-256：** `6E0F0BA4CD65812B36387BCEB21B4A8DE2ACED5B0E1298608EF018D9411D96C9`
 
 适用环境为 Windows Steam 版《死亡细胞》v35。首次安装需订阅 [Dummy Mod V2](https://steamcommunity.com/sharedfiles/filedetails/?id=2661514293)，等待 Steam 下载完成。已订阅的玩家可以直接安装。无需 Blender 或 Python。
 
@@ -25,7 +25,7 @@
 
 ## 版本说明
 
-V16 包含真理角色、动态大衣与麻花辫、进门收手动作和实体武器适配。部分投掷动作仍为空手，少数双手武器可能有握持偏差。大剑第一击手掌偏低是本版已知问题。此版本不含 V16.1 手腕修正或 V17 伙伴协防。
+V16.1 在 V16 基础上微调大剑第一击的手腕与握持：`atkBroadSwordA` 第 08–14 帧前臂/手腕上移 1–3 px，并让近侧手掌压住握柄；与 V16 相比仅这 7 帧不同，其余 10,227 帧完全一致。V16.1 包含真理角色、动态大衣与麻花辫、进门收手动作和实体武器适配。部分投掷动作仍为空手，少数双手武器可能有握持偏差。此版本不含 V17 伙伴协防。
 
 ## 卸载与恢复
 
@@ -33,10 +33,10 @@ V16 包含真理角色、动态大衣与麻花辫、进门收手动作和实体�
 
 ## 文件校验
 
-- 下载的 ZIP：`Istina-V16-Steam.zip`，32,644,811 字节，SHA-256：`57554A849ED2170A14A341735D5F7C99D7C29766E37E4923B80D958778162A3B`
-- ZIP 内的 `res.pak`：35,325,681 字节，SHA-256：`9FB9FF6255442D39B29C1D39FB13AE04F57BFF2ADF895C4647593E1B0E83643D`
+- 下载的 ZIP：`Istina-V16.1-Steam.zip`，32,644,358 字节，SHA-256：`6E0F0BA4CD65812B36387BCEB21B4A8DE2ACED5B0E1298608EF018D9411D96C9`
+- ZIP 内的 `res.pak`：35,325,410 字节，SHA-256：`1ECAC4E5572F2414AAB5E862C0BFE7EB4A6059BE359F524B0101D99DF469C792`
 
-在 PowerShell 中校验 ZIP：`Get-FileHash .\Istina-V16-Steam.zip -Algorithm SHA256`，确认输出与上面的 ZIP 值一致。
+在 PowerShell 中校验 ZIP：`Get-FileHash .\Istina-V16.1-Steam.zip -Algorithm SHA256`，确认输出与上面的 ZIP 值一致。
 
 声明：本项目大部分工作由GPT完成，辅以Minimax M4
 
