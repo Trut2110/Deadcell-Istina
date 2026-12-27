@@ -1,9 +1,17 @@
-# 真理 Istina · 死亡细胞 V16.1
+# 真理 Istina · Shield V02 修正版 1（Steam 测试版）
 
 ![真理 Istina 在《死亡细胞》中的游戏内实机预览](docs/preview.jpg)
 
-> **下载：** [Istina-V16.1-Steam.zip](https://github.com/Trut2110/Deadcell-Istina/releases/tag/v16.1-steam-test)（GitHub Releases 附件）  
-> **ZIP SHA-256：** `6E0F0BA4CD65812B36387BCEB21B4A8DE2ACED5B0E1298608EF018D9411D96C9`
+> **下载：** [Istina-Shield-V02-Fix1-Steam.zip](https://github.com/Trut2110/Deadcell-Istina/releases/tag/shield-v02-fix1-steam-test)（GitHub Releases 附件）  
+> **ZIP SHA-256：** `86A3B7C2724BF4A360895EE19501B5FE5C2B43E1ED7B865C6AFCAB23E273FFBB`
+
+> **Steam 创意工坊：** [Arknights Istina/明日方舟 真理 外观替换 Avatar replace](https://steamcommunity.com/sharedfiles/filedetails/?id=3861633213) —— 订阅后直接在游戏 Mod 菜单勾选启用。
+
+基于 V16.1，适配 15 种盾牌。修正前线盾等盾牌遮住真理脸部和发梢的问题。突击盾沿用单人动作。修正版已通过离线检查，尚待游戏内复测。
+
+![盾牌适配对比：上排为 V16.1 旧版，下排为 V02 原版复刻](docs/shield-preview.png)
+
+升级时请退出游戏，先备份原槽位，再用解压出的 res.pak 替换同名文件。无需叠加旧版。
 
 适用环境为 Windows Steam 版《死亡细胞》v35。首次安装需订阅 [Dummy Mod V2](https://steamcommunity.com/sharedfiles/filedetails/?id=2661514293)，等待 Steam 下载完成。已订阅的玩家可以直接安装。无需 Blender 或 Python。
 
@@ -23,21 +31,17 @@
 2. 老存档可以使用。若想保留正在进行的对局，先复制存档到空槽位并切换到副本。重新开始一局，在模组选单中勾选 Dummy Mod V2。直接继续旧对局可能跳过选单。
 3. 首次测试只开启这一项，使用默认囚犯装束。进入被囚者的牢房后查看角色外观。若头部出现火焰，检查存档当前装备的头部外观。
 
-## 版本说明
+## 停用与恢复
 
-V16.1 在 V16 基础上微调大剑第一击的手腕与握持：`atkBroadSwordA` 第 08–14 帧前臂/手腕上移 1–3 px，并让近侧手掌压住握柄；与 V16 相比仅这 7 帧不同，其余 10,227 帧完全一致。V16.1 包含真理角色、动态大衣与麻花辫、进门收手动作和实体武器适配。部分投掷动作仍为空手，少数双手武器可能有握持偏差。此版本不含 V17 伙伴协防。
+重新开局时取消勾选 Dummy Mod V2。要恢复原槽位，请退出游戏后还原备份的整个文件夹。
 
-## 卸载与恢复
-
-重新开局时取消勾选该模组即可停用。需要恢复原槽位时，在游戏关闭后移出替换包，将备份的文件和示例脚本放回原位置。Steam 更新工坊项目后若外观恢复默认，请重新检查槽位中的文件。
-
-## 文件校验
-
-- 下载的 ZIP：`Istina-V16.1-Steam.zip`，32,644,358 字节，SHA-256：`6E0F0BA4CD65812B36387BCEB21B4A8DE2ACED5B0E1298608EF018D9411D96C9`
-- ZIP 内的 `res.pak`：35,325,410 字节，SHA-256：`1ECAC4E5572F2414AAB5E862C0BFE7EB4A6059BE359F524B0101D99DF469C792`
-
-在 PowerShell 中校验 ZIP：`Get-FileHash .\Istina-V16.1-Steam.zip -Algorithm SHA256`，确认输出与上面的 ZIP 值一致。
+本 Mod 为非官方同人作品，与 Motion Twin / Evil Empire / 鹰角网络 / 悠星网络无关。请使用正版《死亡细胞》。
 
 声明：本项目大部分工作由GPT完成，辅以Minimax M4
 
-本 Mod 为非官方同人作品，与 Motion Twin / Evil Empire 无关。请使用正版《死亡细胞》。
+## 文件校验
+
+- 下载的 ZIP：`Istina-Shield-V02-Fix1-Steam.zip`，32,919,930 字节，SHA-256：`86A3B7C2724BF4A360895EE19501B5FE5C2B43E1ED7B865C6AFCAB23E273FFBB`
+- ZIP 内的 `res.pak`：35,600,202 字节，SHA-256：`15A292E0E0D692E7384FACF16273ED0648461C3D59A760ABFE08BC76003E756D`
+
+在 PowerShell 中校验 ZIP：`Get-FileHash .\Istina-Shield-V02-Fix1-Steam.zip -Algorithm SHA256`，确认输出与上面的 ZIP 值一致。
