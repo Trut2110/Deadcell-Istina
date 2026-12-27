@@ -1,15 +1,22 @@
-# 真理 Istina · Shield V02 修正版 1（Steam 测试版）
+# 真理 Istina · Shield V02 修正版 1 + 受击语音「戳一下」（Steam 测试版）
 
 ![真理 Istina 在《死亡细胞》中的游戏内实机预览](docs/preview.jpg)
 
-> **下载：** [Istina-Shield-V02-Fix1-Steam.zip](https://github.com/Trut2110/Deadcell-Istina/releases/tag/shield-v02-fix1-steam-test)（GitHub Releases 附件）  
-> **ZIP SHA-256：** `86A3B7C2724BF4A360895EE19501B5FE5C2B43E1ED7B865C6AFCAB23E273FFBB`
+> **下载：** [Istina-Shield-Fix1-HitVoice.zip](https://github.com/Trut2110/Deadcell-Istina/releases/tag/shield-v02-fix1-hitvoice-steam-test)（GitHub Releases 附件）  
+> **ZIP SHA-256：** `A7A691AA17249051306C1388A85C1A46300B03231B8F302DE86A05B12769F87E`
 
-> **Steam 创意工坊：** [Arknights Istina/明日方舟 真理 外观替换 Avatar replace](https://steamcommunity.com/sharedfiles/filedetails/?id=3861633213) —— 订阅后直接在游戏 Mod 菜单勾选启用。
+> **Steam 创意工坊：** [Arknights Istina/明日方舟 真理 外观替换 Avatar replace](https://steamcommunity.com/sharedfiles/filedetails/?id=3861633306) —— 订阅后直接在游戏 Mod 菜单勾选启用。
 
 基于 V16.1，适配 15 种盾牌。修正前线盾等盾牌遮住真理脸部和发梢的问题。突击盾沿用单人动作。修正版已通过离线检查，尚待游戏内复测。
 
 ![盾牌适配对比：上排为 V16.1 旧版，下排为 V02 原版复刻](docs/shield-preview.png)
+
+## 受击语音「戳一下」
+
+- 本包在 Shield V02 Fix1 的基础上，合并了受击语音「戳一下」：覆盖玩家非死亡受击时播放的人声资源 `sfx/hero/hero_dmg1.wav`，由原版约 1.63 秒的受击语音换成本素材约 0.545 秒的「戳一下」。
+- 只覆盖这一条人声资源，不改 `data.cdb`、atlas、动作、脚本或玩法；死亡、眩晕、落地音效以及打击/血液/元素反馈音效仍沿用原版。
+- 这是玩家英雄行共用的资源：除真理外，使用 Beheaded / Richter 英雄行的其他外观受到攻击时也会播放同一语音，并非只对真理皮肤生效。
+- 受击语音已合并在本包的 `res.pak` 中，不需要另外加载独立音效包；也不要同时启用会覆盖 `sfx/hero/hero_dmg1.wav` 的其他 Mod。
 
 升级时请退出游戏，先备份原槽位，再用解压出的 res.pak 替换同名文件。无需叠加旧版。
 
@@ -41,7 +48,7 @@
 
 ## 文件校验
 
-- 下载的 ZIP：`Istina-Shield-V02-Fix1-Steam.zip`，32,919,930 字节，SHA-256：`86A3B7C2724BF4A360895EE19501B5FE5C2B43E1ED7B865C6AFCAB23E273FFBB`
-- ZIP 内的 `res.pak`：35,600,202 字节，SHA-256：`15A292E0E0D692E7384FACF16273ED0648461C3D59A760ABFE08BC76003E756D`
+- 下载的 ZIP：`Istina-Shield-Fix1-HitVoice.zip`，32,924,762 字节，SHA-256：`A7A691AA17249051306C1388A85C1A46300B03231B8F302DE86A05B12769F87E`
+- ZIP 内的 `res.pak`：35,607,556 字节，SHA-256：`78CC1CEDFC79181D21406783F82D97C998B6E2B82998107119F85C632CDC2305`
 
-在 PowerShell 中校验 ZIP：`Get-FileHash .\Istina-Shield-V02-Fix1-Steam.zip -Algorithm SHA256`，确认输出与上面的 ZIP 值一致。
+在 PowerShell 中校验 ZIP：`Get-FileHash .\Istina-Shield-Fix1-HitVoice.zip -Algorithm SHA256`，确认输出与上面的 ZIP 值一致。
